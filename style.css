@@ -1,0 +1,12 @@
+/* Efek transisi yang lebih halus untuk semua elemen */
+* {
+    transition: all 0.3s ease-in-out;
+}
+/* Menghilangkan scrollbar default */
+::-webkit-scrollbar {
+    display: none;
+}
+body {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
